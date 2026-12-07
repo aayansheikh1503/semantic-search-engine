@@ -1,3 +1,6 @@
+# CPU-only PyTorch keeps installs small (Streamlit Cloud, laptops without a GPU)
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
 streamlit>=1.32
 sentence-transformers>=2.6
 pypdf>=4.0
